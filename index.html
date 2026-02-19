@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration SPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>User Registration & Profile App</h1>
+    <nav>
+      <button onclick="navigate('register')">Register</button>
+      <button onclick="navigate('profile')">Profile</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Register Page -->
+    <section id="register" class="page active">
+      <h2>Create Account</h2>
+
+      <form id="registerForm">
+        <label>Full Name</label>
+        <input type="text" id="name">
+
+        <label>Email</label>
+        <input type="email" id="email">
+
+        <label>Password</label>
+        <input type="password" id="password">
+        <small id="passwordMsg"></small>
+
+        <label>Age</label>
+        <input type="number" id="age">
+
+        <label>Skills</label>
+        <select id="skill">
+          <option value="">Select</option>
+          <option>Frontend</option>
+          <option>Backend</option>
+          <option>Full Stack</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+
+    <!-- Profile Page -->
+    <section id="profile" class="page">
+      <h2>User Profile</h2>
+
+      <div class="profile-box">
+        <p><strong>Name:</strong> <span id="pName"></span></p>
+        <p><strong>Email:</strong> <span id="pEmail"></span></p>
+        <p><strong>Age:</strong> <span id="pAge"></span></p>
+        <p><strong>Skill:</strong> <span id="pSkill"></span></p>
+      </div>
+
+      <button onclick="navigate('register')">Edit Profile</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Developed by Ubaidulla | Cognifyz Internship Task 4</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
