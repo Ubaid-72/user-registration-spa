@@ -1,7 +1,18 @@
-# Task 4 – User Registration SPA
+# User Registration SPA
 
-Intern Name: Ubaidulla  
-Internship: Cognifyz Full Stack Development  
+## Description
+A single page web application that allows users to register with dynamic form validation and smooth user interaction.
 
-This project demonstrates complex client-side validation, dynamic DOM
-manipulation, and basic client-side routing using JavaScript.
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Single Page Application behavior
+- Real-time form validation
+- Dynamic DOM updates
+
+## Notes
+This project was developed as part of a learning-based full stack development experience.
+All sensitive data has been removed.
